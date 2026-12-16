@@ -1,16 +1,21 @@
-# subabase
+# 🔐 Supabase Auth Demo
 
-A new Flutter project.
+**Sign up** · **Sign in** · **Home screen**
 
-## Getting Started
+Follow an email sign-in from the form to the home screen. This Flutter demo uses `supabase_flutter` for account access.
 
-This project is a starting point for a Flutter application.
+## Follow the auth example
 
-A few resources to get you started if this is your first Flutter project:
+- Sign-up and sign-in screens with supabase_flutter
+- A home screen after login
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
+
+> Needs your own Supabase project URL and anon key.
